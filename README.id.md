@@ -325,6 +325,6 @@ Dirilis di bawah [Lisensi MIT](LICENSE). Pakai, ubah, dan bagikan sesukamu, cuku
 
 <div align="center">
 
-Dibuat oleh **xyraori**
+Dibuat oleh **AdyXSetya(Xyraori)**
 
 </div>
