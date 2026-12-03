@@ -313,6 +313,6 @@ Released under the [MIT License](LICENSE). Use it, modify it, and share it howev
 
 <div align="center">
 
-Made by **xyraori**
+Made by **AdyXSetya(Xyraori)**
 
 </div>
